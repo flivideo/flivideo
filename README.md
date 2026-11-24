@@ -81,13 +81,16 @@ flowchart LR
   FC -->|"name-cut.mp4"| FE["FliEdit<br/>composes the edit"]
   FC -->|"export in videos/"| OP["Overlay Pilot<br/>text overlays"]
   FE -->|"export in videos/"| OP
-  OP -->|"overlay render becomes the final"| LP["FliStudio Launch and Publish"]
-  FE -->|"the final export"| LP
-  FC -->|"the final export"| LP
+  OP -->|"indirect: overlay render becomes the final"| LP["FliStudio Launch and Publish"]
+  FE -->|"indirect: the final export"| LP
+  FC -->|"indirect: the final export"| LP
 ```
 
 Every arrow above is solid because each one is confirmed; the only non-data link is the dotted one (a person reads the
 script, nothing is sent). No edge is left as "unconfirmed": the three the deck could not trace were traced for this map.
+**Three of the solid lines are indirect** (labelled so): Launch and Publish never read an overlay render or an edit by
+name. They read "the final", which fli-core's publish rules pick (a newer overlay render, else FliEdit's export, else
+FliCut's). FliEdit also finds FliCut's `-cut.mp4` by the file-name rule, not by reading FliCut's document.
 
 **Evidence for each hand-off** (paths are relative to each app's repo, on its `main`, checked 24 Nov 2026):
 
@@ -132,8 +135,8 @@ Each pilot is an extension inside FliStudio (`flistudio/modules/`), opened from 
 |---|---|---|
 | Overlay Pilot | on-brand text overlays for finished talking-head videos | `/Users/davidcruwys/dev/ad/flivideo/flistudio/modules/overlay-pilot` |
 | Story Pilot | writes and keeps the script: the story's settings, ordered sources, any number of scripts with versions, audio takes. An agent does the writing; Story Pilot sends the chosen script to Teletubby | `~/dev/ad/flivideo/flistudio/modules/storypilot` |
-| B-roll Pilot | a catalogue of visual material, each item described on arrival |
-| Story Flyover · Storyboard · Playable Timeline | Story Flyover: six pictures of one video's story route. Storyboard: a board for one video, with its lines, the shots under each line and a status on every shot (Script stage). Playable Timeline: a recorded run turned into a presentation you can play (Edit stage) | `~/dev/ad/flivideo/flistudio/modules/broll-pilot` |
+| B-roll Pilot | a catalogue of visual material, each item described on arrival | `~/dev/ad/flivideo/flistudio/modules/broll-pilot` |
+| Story Flyover · Storyboard · Playable Timeline | Story Flyover: six pictures of one video's story route. Storyboard: a board for one video, with its lines, the shots under each line and a status on every shot (Script stage). Playable Timeline: a recorded run turned into a presentation you can play (Edit stage) | `~/dev/ad/flivideo/flistudio/modules/flyover` · `storyboard` · `show-pilot` |
 
 Watch Pilot is separate: a standalone library of great videos and why they're great, shaped like a FliStudio extension (`/Users/davidcruwys/dev/ad/flivideo/watch-pilot`).
 
