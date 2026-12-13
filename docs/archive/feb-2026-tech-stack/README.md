@@ -1,0 +1,1 @@
+Feb 2026 tech-stack docs (standard architecture v1.0, alignment report, four-apps review, replication briefs, dependency updates, FliGen quick wins), written for FliDeck, FliGen, FliHub and Storyline only; stale since Sept 2026 (FliStudio, the AppyTron apps and fli-core came after); replaced by `docs/orch-checkpoint.md` and `docs/architecture-review-2026-10-29.md`.
