@@ -110,7 +110,7 @@ is tracked in `docs/briefs/doc-skills-blind-review.md`; to see the real state, l
 
 - **Original vision (Dec 2025)** — four stages, FliHub as the Stage-2 foundation, FliBrief for Stage 3,
   Gling as the external editor. Harvested: `docs/prior-art-fli-brief.md`.
-- **Feb 2026 tech-stack docs** in `docs/` (`flivideo-standard-architecture-v1.0.md`,
+- **Feb 2026 tech-stack docs** in `docs/archive/feb-2026-tech-stack/` (`flivideo-standard-architecture-v1.0.md`,
   `architecture-alignment-report.md`, `four-apps-progress-review-2026-02-14.md`,
   `replication-briefs-for-remaining-apps.md`) — superseded; they describe the first four apps' shared
   template, not today's suite.

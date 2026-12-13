@@ -55,8 +55,8 @@ All of these were checked 2026-10-29 by flivideo-orch.
 - **FliCut did not show up in the grep.** Verify that before you assert it either way.
 
 **Existing architecture docs.** Both date from February 2026 and may be stale:
-- `/Users/davidcruwys/dev/ad/flivideo/docs/flivideo-standard-architecture-v1.0.md`
-- `/Users/davidcruwys/dev/ad/flivideo/docs/architecture-alignment-report.md`
+- `/Users/davidcruwys/dev/ad/flivideo/docs/archive/feb-2026-tech-stack/flivideo-standard-architecture-v1.0.md`
+- `/Users/davidcruwys/dev/ad/flivideo/docs/archive/feb-2026-tech-stack/architecture-alignment-report.md`
 
 **Live ports:**
 - FliStudio: 7150 (client) and 7151 (server).

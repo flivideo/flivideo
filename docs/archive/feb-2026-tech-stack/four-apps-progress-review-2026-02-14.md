@@ -278,7 +278,7 @@ From `/Users/davidcruwys/dev/ad/flivideo/docs/external-repos-analysis.md`:
 
 ## Section 4: Documents That Need Updating
 
-### 1. `/Users/davidcruwys/dev/ad/flivideo/docs/dependency-updates-2026-02-10.md`
+### 1. `/Users/davidcruwys/dev/ad/flivideo/docs/archive/feb-2026-tech-stack/dependency-updates-2026-02-10.md`
 
 **What needs updating:**
 - Document shows FliHub, FliDeck, and Storyline App needing quality tooling
@@ -293,7 +293,7 @@ From `/Users/davidcruwys/dev/ad/flivideo/docs/external-repos-analysis.md`:
 
 ---
 
-### 2. `/Users/davidcruwys/dev/ad/flivideo/docs/replication-briefs-for-remaining-apps.md`
+### 2. `/Users/davidcruwys/dev/ad/flivideo/docs/archive/feb-2026-tech-stack/replication-briefs-for-remaining-apps.md`
 
 **What needs updating:**
 - Written assuming FliHub, Storyline App, and FliDeck all need full replication
@@ -310,7 +310,7 @@ From `/Users/davidcruwys/dev/ad/flivideo/docs/external-repos-analysis.md`:
 
 ---
 
-### 3. `/Users/davidcruwys/dev/ad/flivideo/docs/flivideo-standard-architecture-v1.0.md`
+### 3. `/Users/davidcruwys/dev/ad/flivideo/docs/archive/feb-2026-tech-stack/flivideo-standard-architecture-v1.0.md`
 
 **What needs updating:**
 - Section 12 (Testing) and Section 13 (CI/CD) marked as "Aspirational - Not Yet Implemented"

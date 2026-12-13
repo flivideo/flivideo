@@ -3,7 +3,7 @@
 **Purpose**: The current architecture of the FliVideo family across four layers, and the design for FliStudio's extension core, written so extension #2 does not copy Overlay Pilot's coupling.
 
 **For Agents**:
-- This supersedes `docs/flivideo-standard-architecture-v1.0.md` and `docs/architecture-alignment-report.md` (Feb 2026, stale).
+- This supersedes `docs/archive/feb-2026-tech-stack/flivideo-standard-architecture-v1.0.md` and `docs/archive/feb-2026-tech-stack/architecture-alignment-report.md` (Feb 2026, stale).
 - §5 is the extension-core design. The build happens tomorrow with David, not overnight.
 - Code was read on 2026-10-29. The B669 ChatGPT dossier is treated as a set of hypotheses; the code is the truth.
 - Written by session `flivideo-arch-rsch` (M4). Extension architecture is owned by `flivideo-orch`, not by builders.
