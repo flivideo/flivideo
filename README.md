@@ -144,7 +144,7 @@ Watch Pilot is separate: a standalone library of great videos and why they're gr
 
 | App | Why it is kept | Path |
 |---|---|---|
-| Storyline | content planning; its own GitHub org (`appydave-storyline`). "Kind of dead, but it's not — we've got to do something with it" (David, 2026-09-23) | `/Users/davidcruwys/dev/ad/flivideo/storyline-app` |
+| Storyline | content planning; its own GitHub org (`appydave-storyline`). Mostly dormant; David wants something done with it (2026-09-23) | `/Users/davidcruwys/dev/ad/flivideo/storyline-app` |
 | FliLaunch | YouTube launch packaging; folds into FliYLO | `/Users/davidcruwys/dev/ad/flivideo/flilaunch` |
 | FliStack | the catalogue of creator tools (agents, skills, plugins, apps), as schema, data and scripts. No app UI | `/Users/davidcruwys/dev/ad/flivideo/flistack` |
 

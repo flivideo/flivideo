@@ -407,7 +407,7 @@ This is KBDE's C1–C16 idea at in-process size. It **fails at the author's desk
 | Target busy / restart | Each extension re-implements it | Central | Central: the host never **restarts** a target. Not running → it **starts** it at the brand and project (FliStudio's existing launch code) |
 | Testability | Real ports in tests | One fake per bespoke verb | `fakeHost({ apps: { teletubby: fake } })`; conformance checks every call is declared |
 | Code per new extension | Most (door code each time) | A new FliStudio verb per need, so host edits come back | **One descriptor line**: `apps: { teletubby: ['write_script'] }` |
-| Target not running | Each decides | Central | **Auto-start at the brand and project, then call** (David 2026-10-30: "there's nothing wrong with starting these applications automatically"). If it's running on a *different* project and `system.status` busy is non-empty, refuse rather than switch it away from someone's work |
+| Target not running | Each decides | Central | **Auto-start at the brand and project, then call** (David, 2026-10-30: starting these apps automatically is fine). If it's running on a *different* project and `system.status` busy is non-empty, refuse rather than switch it away from someone's work |
 
 **Recommendation: the hybrid.**
 - **extension-core:**
@@ -431,7 +431,7 @@ This is KBDE's C1–C16 idea at in-process size. It **fails at the author's desk
 
 ## 6 · Packages: the call
 
-**Use the workspace properly now; leave separate repos and publishing for later, probably never.** David's instinct ("too early; get the architecture right so the later move is copy-and-paste") is right about *repos and publishing*, and wrong about the *workspace*:
+**Use the workspace properly now; leave separate repos and publishing for later, probably never.** David's instinct (too early; get the architecture right first, so the later move is easy) is right about *repos and publishing*, and wrong about the *workspace*:
 
 - Overlay Pilot is already an npm workspace package.
 - The thing that blocks a copy-and-paste move is not the package boundary. It is the relative-path import, the hand-wired host lists and the contract living in the wrong package.

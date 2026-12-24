@@ -29,6 +29,7 @@ cat_clean() { out=$1; title=$2; shift 2; tmp=$(mktemp); for f in "$@"; do python
 BR=/Users/davidcruwys/dev/ad/brains
 cat_clean $B/60-filmstudio-study.md "FilmStudio study — verdict first (FliEdit blueprint; overlays via HyperFrames + FliTools; FliGate is an OPEN proposal)" \
   $BR/filmstudio/verdict.md $BR/filmstudio/flivideo-mapping.md $BR/filmstudio/overlay-comparison.md $BR/filmstudio/capability-inventory.md
+# The notes are private since 2026-12-24 and this repo is public: never commit a rebuilt 70-flicut-ux.md.
 cat_clean $B/70-flicut-ux.md "FliCut UX — the 18 jobs, David's observations, and the editor UX research (cut loupe, two-lane timeline, mode switch)" \
-  $R/docs/briefs/flicut-usability-notes.md $BR/video-editing-as-code/editor-ux-research.md
+  /Users/davidcruwys/dev/appyrigs/archive/flivideo/flivideo/docs/briefs/flicut-usability-notes.md $BR/video-editing-as-code/editor-ux-research.md
 echo built; ls $B

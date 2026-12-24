@@ -6,8 +6,7 @@ crosses apps.
 
 ## Waiting for David to guide (not a go)
 
-David, 2026-10-31 20:47 +07: "I have no idea about the automation spec page or the YouTube daily sync... they should be
-put onto a backlog because I'm not there to guide that."
+David, 2026-10-31: the automation spec page and the YouTube daily sync go on the backlog until he can guide them.
 
 ### Session data copies: one way for every app (2026-11-04)
 
@@ -97,17 +96,13 @@ and whether they go into git is **hot** (to be talked through on 2026-11-04). It
   extension that holds and organises the prompts and recipes for artifact tools, so any of them can be re-made on
   demand for a project and improved later. The tools stay out of the apps; only their recipes are kept. Today's tools:
   the join listening sheet (`flivideo:join-sheet` skill) and the Story Pilot scripts sheet (`flivideo:scripts-sheet`
-  skill), both in appydave-plugins. *Source:* David, 11 Nov, relayed by exec-coord: "since the creation of an artefact
-  is really just the storage of a prompt, I could see a specialised prompt storage mechanism in Fli Studio (designed
-  around just holding and organising prompts for creating artefacts for certain tools on demand)... Once we dial in
-  FliCut we may never need that tool again but we wouldn't actually want to lose that tool in the future... I'm
-  thinking of this as a backlog item for a future extension, not as an on-the-fly studio system and not as something
-  to do right now."
+  skill), both in appydave-plugins. *Source:* David, 11 Nov, relayed by exec-coord: an artifact is really a
+  stored prompt, so FliStudio could have one place that holds and organises them. A tool may stop being needed (once
+  FliCut is dialled in, say) but shouldn't be lost. A future extension, not something to do now.
 - **Story Pilot data island: who added what, and who lets it in, banked 2026-11-11. Not started; not to build now.**
-  *Source:* David, 11 Nov, looking at an AITLDR video's data island in Story Pilot: "I don't think things just go in
-  there because the AI decides. When a human is building a story, the human needs to guide what goes in there a bit."
-  And: "How do we say, 'Stuff is not really relevant'? Is that not relevant at all, yes or no, or is it not relevant
-  for maybe a run?" What happened there: an agent added all 8 items at David's request; the record of who added each
+  *Source:* David, 11 Nov, looking at an AITLDR video's data island in Story Pilot: the AI alone shouldn't
+  decide what goes in; the person building the story guides it. He also asked how to mark something as not relevant:
+  not at all, or only not for this run. What happened there: an agent added all 8 items at David's request; the record of who added each
   one exists (`added.by` / `added.at` in the resources file) but nothing on screen showed it, so the editor believed
   they had arrived on their own.
   1. Show provenance on every island item: who added it (a person, or which agent and session), when, and why.
