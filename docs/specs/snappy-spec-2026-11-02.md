@@ -197,6 +197,13 @@ Out of v1: multi-region, window-follow, label/annotate, scroll-stitch, video, de
 | 6 | Region storage | **One config file** `~/.config/appydave/snappy.json`, with a **`scope` field on each region** (global \| brand \| project) |
 | 7 | B-Roll Pilot contract | **Region, group and sequence fields go to B-Roll Pilot**, routed through `flivideo-orch` |
 | 8 | Output | **PNG** at native pixels |
+| 9 | Mouse with a series (David, 30 Dec 2026: "happy to save the clicks and the cursor position, but not draw") | With a series, **save the mouse path and the clicks** (time, position inside the region) in a file beside the pictures. The pictures themselves carry **no cursor**. Snappy **never draws, smooths or animates** a cursor: playback does that (Playable Timeline). |
+
+**Notes on decision 9 (Bruce, 30 Dec 2026, not yet designed or tested):**
+- Use the same file shape as the demo driver's run record (`flistudio/modules/show-pilot/driver-kit/src/record.mjs`: move, click, type, scroll, rest with x, y and time), so one player reads both. Extend it, don't invent a second one. Never save typed text or keys.
+- Add to test S1: does watching clicks outside Snappy's own windows need a macOS permission beyond Screen Recording?
+- Out of scope still: sound, video, editing.
+- Open (David, 30 Dec): should the demo driver and Snappy be one capture system, with the shared part in FliTools? Not decided.
 
 **Future direction (David, 2026-11-02):** FliStudio may later provide brand-level and machine-level configuration.
 Snappy's single file is the v1 answer; design the region `scope` field so a later FliStudio-provided brand/machine
